@@ -1,5 +1,12 @@
 # DiscWright for Linux
 
+**The Linux version is the C# app in `app/`, since 2026-11-15.** The Python port
+in the rest of this repository followed the PowerShell app, which has retired,
+and gets no new work. The reference is the C# app on `main` of
+`lazardjokovic/discwright`. From here to "Working rules" this file describes the
+Python port and is history. The working rules and "Where things stand" hold for
+both. On 2027-01-01 the copy in `app/` was 404 changes behind Windows `main`.
+
 Read this first. It carries the decisions and working rules from where this repo
 was started, so work can continue on any machine.
 
@@ -139,9 +146,8 @@ These are the owner's, carried over from the Windows project. Follow them here.
   deleting `main`, and `v*` release tags cannot be moved or deleted once pushed.
   If a CI job is renamed, the required check in the `main` ruleset has to be
   renamed with it, or every PR waits for a check that never reports.
-- **Commits** end with `Co-Authored-By:` naming the model that wrote them, as in
-  `Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>`, Fable in a Fable
-  session and Opus in an Opus one, and nothing else: no session links. **PR descriptions** end with
+- **Commits** end with `Co-Authored-By:` naming the model that wrote them,
+  Fable in a Fable session and Opus in an Opus one, and nothing else: no session links. **PR descriptions** end with
   `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
 - **Keep the owner's real name out of anything public.** The published identity is
   the project's own: the winget publisher is `DiscWright`, not a person.
